@@ -11,7 +11,8 @@ Let's start:
 1. Collect all info about previous commits into "release notes", and determine the versions change in terms of major/minor/hotfix terminology by semantic versioning.
 1. Change the version of on the package.json according to the decision made in the previous step.
 1. Push the `package.json` with its updated version to GitHub master.
-1. Log in to NPM and publish the package from the package you'd like to release e.g. `project-scripts`.
+1. Log in to NPM and publish the package from the folder you'd like to release e.g. `project-scripts`.
 1. Go to GitHub, create a new tag from the master branch for this release and publish the release notes you've prepared from previous steps.
+1. Pray it worked.
 
 
